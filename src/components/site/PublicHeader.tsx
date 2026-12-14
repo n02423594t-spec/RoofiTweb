@@ -144,19 +144,19 @@ export function PublicHeader() {
         className={cn(
           "fixed inset-x-0 top-0 z-[100] pt-[var(--safe-area-top)] transition-all duration-300",
           scrolled && !menuOpen
-            ? "border-b border-white/10 bg-[#0d1117]/86 py-3 backdrop-blur-md"
-            : "bg-transparent py-4 sm:py-5",
+            ? "border-b border-white/10 bg-[#0d1117]/86 py-2.5 backdrop-blur-md sm:py-3"
+            : "bg-transparent py-3 sm:py-5",
         )}
       >
-        <div className="mobile-container flex items-center justify-between gap-4">
+        <div className="mobile-container flex items-center justify-between gap-2.5 sm:gap-4">
           {/* Left: Big Crisp RoofiT Brand Logo */}
           <Link
             aria-label="RoofiT Chromadek Factory Home"
-            className="group relative inline-flex items-center rounded-xl bg-white/96 px-3.5 py-2 shadow-[0_8px_28px_rgb(0_0_0_/_0.28)] ring-1 ring-white/20 transition hover:bg-white sm:px-4 sm:py-2.5"
+            className="group relative inline-flex shrink-0 items-center rounded-xl bg-white/96 px-2.5 py-1.5 shadow-[0_8px_28px_rgb(0_0_0_/_0.28)] ring-1 ring-white/20 transition hover:bg-white sm:px-4 sm:py-2.5"
             href="/"
             onClick={() => setMenuOpen(false)}
           >
-            <div className="relative h-10 w-32 sm:h-12 sm:w-40 lg:h-14 lg:w-48">
+            <div className="relative h-8 w-28 sm:h-12 sm:w-40 lg:h-14 lg:w-48">
               <Image
                 alt="RoofiT Chromadek Factory"
                 className="object-contain object-left"
@@ -181,7 +181,7 @@ export function PublicHeader() {
               aria-expanded={menuOpen}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               className={cn(
-                "group inline-flex min-h-11 items-center gap-3 rounded-full border px-4 py-2 text-xs font-black uppercase tracking-[0.14em] backdrop-blur-md transition duration-300 active:scale-95 sm:min-h-12 sm:px-5",
+                "group inline-flex min-h-10 shrink-0 items-center gap-2 rounded-full border px-3.5 py-1.5 text-[11px] font-black uppercase tracking-[0.12em] backdrop-blur-md transition duration-300 active:scale-95 sm:min-h-12 sm:gap-3 sm:px-5 sm:py-2 sm:text-xs sm:tracking-[0.14em]",
                 menuOpen
                   ? "border-white/35 bg-white/10 text-white hover:border-accent hover:text-accent"
                   : "border-white/25 bg-[#121212]/72 text-white hover:border-accent hover:bg-[#121212]",
@@ -300,7 +300,7 @@ export function PublicHeader() {
 
             {/* Menu Content Grid */}
             <motion.div
-              className="relative z-10 h-dvh overflow-y-auto px-[var(--page-padding-mobile)] pb-12 pt-28 sm:px-8 sm:pt-32 lg:px-14 lg:pt-36"
+              className="relative z-10 h-dvh overflow-y-auto px-[var(--page-padding-mobile)] pb-[calc(var(--mobile-bottom-action-bar-height)+2rem)] pt-24 sm:px-8 sm:pb-12 sm:pt-32 lg:px-14 lg:pt-36"
               transition={{ duration: reduced ? 0 : 0.42, delay: reduced ? 0 : 0.2, ease: EASE }}
               variants={{
                 closed: { opacity: 0, y: 14 },

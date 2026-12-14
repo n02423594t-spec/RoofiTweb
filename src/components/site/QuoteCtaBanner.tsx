@@ -39,9 +39,9 @@ export function QuoteCtaBanner() {
           <p className="mt-4 max-w-2xl text-sm leading-6 text-white/84 sm:text-base">
             Visit RoofiT Chromadek Factory at <strong>7 Charter Rd (Opposite Zuva, near Mbare Flyover)</strong> or send your roof plan on WhatsApp for rapid factory cutting, loading, and competitive Zimbabwean pricing.
           </p>
-          <div className="mt-6 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[var(--emerald)] px-6 text-sm font-black text-white shadow-lg transition hover:bg-[var(--emerald-strong)]"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[var(--emerald)] px-6 text-sm font-black text-white shadow-lg transition hover:bg-[var(--emerald-strong)] sm:w-auto"
               href={`https://wa.me/${roofitCompany.phones[0].whatsapp}?text=${encodeURIComponent(
                 "Hello RoofiT Chromadek Factory, please assist me with a roofing quotation.",
               )}`}
@@ -52,7 +52,7 @@ export function QuoteCtaBanner() {
               Order via WhatsApp
             </a>
             <Link
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-accent bg-accent px-6 text-sm font-black text-charcoal transition hover:bg-[var(--accent-soft)]"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border border-accent bg-accent px-6 text-sm font-black text-charcoal transition hover:bg-[var(--accent-soft)] sm:w-auto"
               href="/contact"
             >
               Get Directions &amp; Hours

@@ -192,7 +192,12 @@ export function RoofiTChatbot() {
   return (
     <>
       {/* Floating Chat Launcher (Powerhaven style: pill prompt + circular FAB) */}
-      <div className="fixed bottom-[calc(var(--mobile-bottom-action-bar-height)+0.75rem)] right-4 z-[70] flex items-center gap-2.5 md:bottom-6 md:right-6">
+      <div
+        className={cn(
+          "fixed bottom-[calc(var(--mobile-bottom-action-bar-height)+0.75rem)] right-3 z-[70] flex items-center gap-2.5 md:bottom-6 md:right-6",
+          isOpen && "max-md:hidden",
+        )}
+      >
         {!isOpen ? (
           <button
             aria-label="Open RoofiT Chromadek Assistant"
@@ -224,7 +229,7 @@ export function RoofiTChatbot() {
           <motion.aside
             animate={{ opacity: 1, y: 0, scale: 1 }}
             aria-label="RoofiT Virtual Assistant"
-            className="fixed bottom-[calc(var(--mobile-bottom-action-bar-height)+4.8rem)] right-3 z-[75] flex h-[min(600px,calc(100dvh-10rem))] w-[min(430px,calc(100vw-24px))] flex-col overflow-hidden rounded-[1.15rem] border border-border bg-white shadow-[0_24px_60px_rgba(13,22,38,0.3)] md:bottom-24 md:right-6 md:h-[min(620px,calc(100dvh-120px))]"
+            className="fixed inset-x-3 bottom-[calc(var(--mobile-bottom-action-bar-height)+0.75rem)] z-[75] flex h-[min(74dvh,560px)] w-auto flex-col overflow-hidden rounded-[1.15rem] border border-border bg-white shadow-[0_24px_60px_rgba(13,22,38,0.3)] md:inset-x-auto md:bottom-24 md:right-6 md:h-[min(620px,calc(100dvh-120px))] md:w-[min(430px,calc(100vw-48px))]"
             exit={{ opacity: 0, y: 16, scale: 0.97 }}
             initial={reduced ? { opacity: 0 } : { opacity: 0, y: 18, scale: 0.96 }}
             transition={{ duration: reduced ? 0.1 : 0.28, ease: motionEase }}

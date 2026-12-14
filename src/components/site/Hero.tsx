@@ -127,7 +127,7 @@ export function Hero() {
     <section
       className={cn(
         "relative z-[2] bg-[#121212] text-[#fafafa]",
-        reduced ? "h-auto" : "h-[160svh]",
+        reduced ? "h-auto" : "h-[135svh] md:h-[160svh]",
         ready && "kh-ready",
       )}
       id="hero"
@@ -170,26 +170,26 @@ export function Hero() {
         <div aria-hidden="true" className="kh-lat" />
 
         {/* Foreground Content */}
-        <div className="mobile-container relative z-10 flex min-h-full flex-1 flex-col justify-between pb-[clamp(24px,5vh,56px)] pt-[clamp(108px,15vh,148px)]">
+        <div className="mobile-container relative z-10 flex min-h-full flex-1 flex-col justify-between pb-[calc(var(--mobile-bottom-action-bar-height)+1.1rem)] pt-[clamp(84px,12svh,148px)] md:pb-[clamp(28px,5vh,56px)]">
           {/* Center Giant Letter-Revealed Display Headline */}
           <div className="grid flex-1 items-center">
             <h1
               aria-label="Chromadek roofing factory: Perfect roofing sheets."
-              className="m-0 font-sans font-semibold leading-[0.92] tracking-[-0.045em] text-[#fafafa] text-[clamp(2.9rem,9.6vw,9.8rem)]"
+              className="m-0 font-sans font-semibold leading-[0.94] tracking-[-0.04em] text-[#fafafa] text-[clamp(2.15rem,9.5vw,9.8rem)]"
             >
               {/* Kicker */}
               <span
                 aria-hidden="true"
                 className={cn(
-                  "mb-5 block font-sans text-[clamp(0.7rem,1vw,0.82rem)] font-bold uppercase tracking-[0.2em] text-white/80 transition-all duration-1000",
+                  "mb-3.5 block font-sans text-[clamp(0.62rem,2.3vw,0.82rem)] font-bold uppercase tracking-[0.14em] text-white/80 transition-all duration-1000 sm:mb-5 sm:tracking-[0.2em]",
                   ready ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
                 )}
                 ref={kickRef}
                 style={{ transitionDelay: "650ms" }}
               >
-                <span className="inline-flex items-center gap-3">
-                  <i className="inline-block h-px w-6 bg-accent" />
-                  RoofiT Chromadek Factory · Shasha dzeMarata
+                <span className="inline-flex flex-wrap items-center gap-2 sm:gap-3">
+                  <i className="inline-block h-px w-5 shrink-0 bg-accent sm:w-6" />
+                  <span>RoofiT Chromadek Factory · Shasha dzeMarata</span>
                 </span>
               </span>
 
@@ -242,26 +242,26 @@ export function Hero() {
           {/* Bottom Bar: Lede Copy + Warranty Badge + Get a Quote CTA */}
           <div
             className={cn(
-              "mt-6 grid items-end gap-5 transition-all duration-1000 lg:grid-cols-[minmax(0,1fr)_auto]",
+              "mt-4 grid items-end gap-4 transition-all duration-1000 sm:mt-6 sm:gap-5 lg:grid-cols-[minmax(0,1fr)_auto]",
               ready ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0",
             )}
             ref={footRef}
             style={{ transitionDelay: "780ms" }}
           >
-            <p className="m-0 max-w-[46ch] text-sm leading-6 text-white/82 sm:text-base sm:leading-7">
+            <p className="m-0 max-w-[46ch] text-[0.82rem] leading-5 text-white/82 sm:text-base sm:leading-7">
               Zimbabwe&apos;s direct Chromadek roofing factory at 7 Charter Road, Harare — manufacturing cut-to-length IBR, Q-Tile, S-Tile, Frosted Stone-Coated sheets, ridges, gutters, and fixings.
             </p>
 
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4 lg:justify-end">
+            <div className="grid w-full grid-cols-1 gap-2.5 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-4 lg:justify-end">
               <Link
-                className="inline-flex items-center gap-3 rounded-xl border border-white/15 bg-white/6 px-4 py-2.5 text-left backdrop-blur-md transition hover:border-accent/60 hover:bg-white/10"
+                className="inline-flex items-center justify-between gap-3 rounded-xl border border-white/15 bg-white/6 px-3.5 py-2 text-left backdrop-blur-md transition hover:border-accent/60 hover:bg-white/10 sm:justify-start sm:px-4 sm:py-2.5"
                 href="/estimator"
               >
-                <span className="inline-flex items-center gap-1.5 text-sm font-black text-accent">
-                  <ShieldCheck size={17} />
+                <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-black text-accent sm:text-sm">
+                  <ShieldCheck size={16} />
                   10 Years
                 </span>
-                <span className="text-[0.72rem] leading-4 text-white/78">
+                <span className="text-[0.7rem] leading-4 text-white/78 sm:text-[0.72rem]">
                   Paint Warranty · All Gauges
                   <br />
                   <strong className="text-white">IBR from $3.00/m</strong>
@@ -269,7 +269,7 @@ export function Hero() {
               </Link>
 
               <Link
-                className="group inline-flex min-h-12 items-center gap-2.5 rounded-full bg-accent px-6 text-sm font-black text-charcoal shadow-[0_14px_32px_rgb(249_228_0_/_0.26)] transition hover:-translate-y-0.5 hover:bg-[var(--accent-soft)]"
+                className="group inline-flex min-h-11 w-full items-center justify-center gap-2.5 rounded-full bg-accent px-5 text-sm font-black text-charcoal shadow-[0_14px_32px_rgb(249_228_0_/_0.26)] transition hover:-translate-y-0.5 hover:bg-[var(--accent-soft)] sm:min-h-12 sm:w-auto sm:px-6"
                 href="/products"
               >
                 <span>Explore Catalog</span>
