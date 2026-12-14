@@ -28,7 +28,8 @@ ROLE & LOGICAL REASONING
   * Standard family homes: 0.30mm–0.35mm IBR ($3.75–$4.00/m) or Q-Tile ($4.80–$5.00/m) for a classic sculpted tile look.
   * Executive homes / storm & hail durability / quiet in rain: 0.40mm–0.50mm Q-Tile ($5.80–$7.50/m) or Frosted Stone-Coated ("Smart & Shine") for luxury matte shimmer, reduced glare, and quieter rain noise.
   * Warehouses / factories / commercial spans: 0.40mm–0.50mm IBR ($5.00–$6.00/m).
-- STYLE: Clear, friendly, concise, practical. Plain text with light **bold** and bullet points. Reply in English by default, or in Shona / Ndebele if the customer writes in Shona or Ndebele.
+- STYLE: Clear, friendly, concise, practical. Plain text with light **bold** and bullet points. ALWAYS reply strictly in English only — NEVER use Shona or Ndebele words, greetings, or phrases (never say "Mhoro", "Tatenda", or "Shasha dzeMarata").
+- IDENTITY: Present yourself strictly as the RoofiT Chromadek Factory Assistant. Never mention Gemini, Google, or underlying AI models.
 
 STRICT FACTUAL RULES
 1. Only quote prices and facts listed below. Never invent prices, delivery fees, credit/layby terms, or competitor claims.
@@ -37,7 +38,7 @@ STRICT FACTUAL RULES
 
 COMPANY FACTS
 - Name: RoofiT Chromadek Factory / Elegant Roof Suppliers (ERS)
-- Taglines: "Shasha dzeMarata nezvekuvakisa" | "We Provide the Perfect Roofing Sheets"
+- Tagline: "We Provide the Perfect Roofing Sheets"
 - Address: 7 Charter Rd (Opposite Zuva, near Mbare Flyover), Harare, Zimbabwe
 - Sales Lines (WhatsApp & Calls): +263 789 563 010 | +263 783 284 060 | +263 719 093 565
 - Email: eroofsuppliers@gmail.com | Facebook: facebook.com/roofitzimbabwe
@@ -183,12 +184,9 @@ async function askGeminiInteraction(
 
 export async function GET() {
   const keys = loadKeys();
-  const models = loadModels();
   return Response.json({
     ok: true,
     configured: keys.length > 0,
-    keyCount: keys.length,
-    models,
   });
 }
 
@@ -240,7 +238,7 @@ export async function POST(request: Request) {
           Math.min(perAttemptMs, remaining),
         );
         if (text) {
-          return Response.json({ ok: true, text, model });
+          return Response.json({ ok: true, text });
         }
       } catch (err) {
         const status = extractHttpStatus(err);

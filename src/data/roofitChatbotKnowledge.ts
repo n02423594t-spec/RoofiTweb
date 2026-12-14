@@ -179,7 +179,7 @@ export const INITIAL_ROOFIT_WELCOME = {
   text: [
     `👋 **Hello! I’m the RoofiT Chromadek Factory Assistant.**`,
     ``,
-    `Welcome to **RoofiT (Elegant Roof Suppliers)** — *Shasha dzeMarata nezvekuvakisa* at **7 Charter Rd, Harare**!`,
+    `Welcome to **RoofiT (Elegant Roof Suppliers)** at **7 Charter Rd, Harare** — *We Provide the Perfect Roofing Sheets*.`,
     ``,
     `Ask me for instant prices on **IBR**, **Q-Tile**, **S-Tile**, **Frosted Stone-Coated sheets**, **ridges & valley gutters**, **Alucushion & nails**, or type your measurements *(e.g. "30 sheets 4m 0.40mm Q-Tile")* for an instant estimate!`,
   ].join("\n"),
@@ -205,7 +205,7 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
     );
   if (isGreeting) {
     return {
-      text: `Mhoro / Hello! Welcome to **RoofiT Chromadek Factory** (*Shasha dzeMarata*). How can I help you today — would you like **IBR**, **Q-Tile**, **Frosted Stone-Coated**, or **Ridges & Gutters** pricing?`,
+      text: `Hello! Welcome to **RoofiT Chromadek Factory** in Harare. How can I help you today — would you like **IBR**, **Q-Tile**, **Frosted Stone-Coated**, or **Ridges & Gutters** pricing?`,
       nextContext: context,
     };
   }

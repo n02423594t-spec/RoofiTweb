@@ -250,7 +250,7 @@ export function RoofiTChatbot() {
                   <strong className="block truncate text-sm font-black">RoofiT Assistant</strong>
                   <small className="flex items-center gap-1.5 text-[11px] text-white/80">
                     <span className="sp-pulse size-2 rounded-full bg-[var(--emerald)]" />
-                    {aiReady ? "Gemini AI • 24/7 Reasoning" : "Instant Replies • 24/7 Automated"}
+                    Online • Instant Replies
                   </small>
                 </div>
               </div>
