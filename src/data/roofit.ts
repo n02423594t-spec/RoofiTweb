@@ -73,9 +73,9 @@ export const roofitCompany = {
   facebookUrl: "https://www.facebook.com/roofitzimbabwe/",
   facebookHandle: "@roofitzimbabwe",
   phones: [
-    { display: "+263 789 563 010", href: "tel:+263789563010", whatsapp: "263789563010", primary: true },
-    { display: "+263 783 284 060", href: "tel:+263783284060", whatsapp: "263783284060", primary: false },
-    { display: "+263 719 093 565", href: "tel:+263719093565", whatsapp: "263719093565", primary: false },
+    { display: "+263 713 527 136", href: "tel:+263713527136", whatsapp: "263713527136", primary: true },
+    { display: "+263 718 378 024", href: "tel:+263718378024", whatsapp: "263718378024", primary: false },
+    { display: "+263 788 001 633", href: "tel:+263788001633", whatsapp: "263788001633", primary: false },
   ],
   hours: [
     { days: "Monday – Friday", time: "08:00 – 17:00" },

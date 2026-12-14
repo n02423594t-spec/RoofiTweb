@@ -19,7 +19,7 @@ export type PublicNavItem = PublicNavLink | PublicNavDropdown;
 export const utilityLinks: PublicNavLink[] = [
   { label: "7 Charter Rd, Harare", href: "/contact#location" },
   { label: "Mon–Fri 8am–5pm • Sat 8am–2pm", href: "/contact#hours" },
-  { label: "+263 789 563 010", href: "tel:+263789563010" },
+  { label: "+263 713 527 136", href: "tel:+263713527136" },
   { label: "Facebook", href: "https://www.facebook.com/roofitzimbabwe/" },
 ];
 
@@ -57,7 +57,7 @@ export const publicNavItems: PublicNavItem[] = [
     footerLinks: [
       { label: "View Full Pricelist", href: "/estimator" },
       { label: "10-Year Paint Warranty", href: "/about" },
-      { label: "WhatsApp Order Desk", href: "https://wa.me/263789563010" },
+      { label: "WhatsApp Order Desk", href: "https://wa.me/263713527136" },
     ],
   },
   { label: "Estimator & Pricing", href: "/estimator" },

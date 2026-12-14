@@ -40,7 +40,8 @@ COMPANY FACTS
 - Name: RoofiT Chromadek Factory / Elegant Roof Suppliers (ERS)
 - Tagline: "We Provide the Perfect Roofing Sheets"
 - Address: 7 Charter Rd (Opposite Zuva, near Mbare Flyover), Harare, Zimbabwe
-- Sales Lines (WhatsApp & Calls): +263 789 563 010 | +263 783 284 060 | +263 719 093 565
+- Main WhatsApp & Calls Line: +263 713 527 136 (0713527136)
+- Secondary Lines: +263 718 378 024 (0718378024) | +263 788 001 633 (0788001633)
 - Email: eroofsuppliers@gmail.com | Facebook: facebook.com/roofitzimbabwe
 - Hours: Monday–Friday 08:00–17:00, Saturday 08:00–14:00 (Sunday selected promos / by appointment)
 - Warranty: 10 Years Paint Warranty on Chromadek sheets. Custom cut-to-length rolling at our factory.
