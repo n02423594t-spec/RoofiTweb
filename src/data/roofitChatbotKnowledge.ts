@@ -1,3 +1,4 @@
+import { getRoofitBusinessHoursStatus } from "@utils/businessHours";
 import { roofitCompany } from "./roofit";
 
 export interface ChatFlierItem {
@@ -204,8 +205,12 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
       lower,
     );
   if (isGreeting) {
+    const status = getRoofitBusinessHoursStatus();
+    const afterHoursPrefix = status.isAfterHours
+      ? `Our 7 Charter Rd factory desk is currently in **after-hours mode** (we reopen ${status.nextOpenLabel}), but I can still help you right now!\n\n`
+      : "";
     return {
-      text: `Hello! Welcome to **RoofiT Chromadek Factory** in Harare. How can I help you today — would you like **IBR**, **Q-Tile**, **Frosted Stone-Coated**, or **Ridges & Gutters** pricing?`,
+      text: `${afterHoursPrefix}Hello! Welcome to **RoofiT Chromadek Factory** in Harare. How can I help you today — would you like **IBR**, **Q-Tile**, **Frosted Stone-Coated**, or **Ridges & Gutters** pricing?`,
       nextContext: context,
     };
   }

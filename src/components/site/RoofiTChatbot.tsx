@@ -14,6 +14,7 @@ import {
   type ChatFlierItem,
   type ChatMapCard,
 } from "@data/roofitChatbotKnowledge";
+import { getRoofitBusinessHoursStatus } from "@utils/businessHours";
 import { cn } from "@utils/cn";
 
 interface ChatMessage {
@@ -59,8 +60,18 @@ export function RoofiTChatbot() {
   const [chatContext, setChatContext] = useState<ChatContext>({});
   const [input, setInput] = useState("");
   const [aiReady, setAiReady] = useState<boolean | null>(null);
+  const [afterHours, setAfterHours] = useState<boolean>(false);
   const [activeFlier, setActiveFlier] = useState<ChatFlierItem | null>(null);
   const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const syncHours = () => {
+      setAfterHours(getRoofitBusinessHoursStatus().isAfterHours);
+    };
+    syncHours();
+    const id = window.setInterval(syncHours, 60000);
+    return () => window.clearInterval(id);
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -249,8 +260,13 @@ export function RoofiTChatbot() {
                 <div className="min-w-0">
                   <strong className="block truncate text-sm font-black">RoofiT Assistant</strong>
                   <small className="flex items-center gap-1.5 text-[11px] text-white/80">
-                    <span className="sp-pulse size-2 rounded-full bg-[var(--emerald)]" />
-                    Online • Instant Replies
+                    <span
+                      className={cn(
+                        "sp-pulse size-2 rounded-full",
+                        afterHours ? "bg-accent" : "bg-[var(--emerald)]",
+                      )}
+                    />
+                    {afterHours ? "After-Hours Mode • Instant Replies" : "Online • Instant Replies"}
                   </small>
                 </div>
               </div>

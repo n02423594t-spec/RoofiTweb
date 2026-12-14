@@ -1,4 +1,5 @@
 import { GoogleGenAI } from "@google/genai";
+import { getRoofitBusinessHoursStatus } from "@utils/businessHours";
 
 /**
  * Current Gemini text & reasoning models, ordered for fast, accurate customer reasoning
@@ -141,6 +142,7 @@ async function askGeminiInteraction(
   apiKey: string,
   model: string,
   prompt: string,
+  systemInstruction: string,
   timeoutMs: number,
 ): Promise<string> {
   const ai = new GoogleGenAI({ apiKey });
@@ -158,7 +160,7 @@ async function askGeminiInteraction(
     ai.interactions.create({
       model,
       input: prompt,
-      system_instruction: SYSTEM_INSTRUCTION,
+      system_instruction: systemInstruction,
       store: false,
     }),
     timeoutPromise,
@@ -214,6 +216,19 @@ export async function POST(request: Request) {
 
   const models = loadModels();
   const prompt = buildConversationPrompt(body.history, message);
+  const hoursStatus = getRoofitBusinessHoursStatus();
+  const runtimeSystemInstruction = hoursStatus.isAfterHours
+    ? `${SYSTEM_INSTRUCTION}
+
+LIVE STATUS — AFTER-HOURS MODE (${hoursStatus.day} ${hoursStatus.timeLabel}):
+- Our 7 Charter Rd factory desk is currently CLOSED (after-hours mode starts at 17:00 Mon–Fri, 14:40 on Saturday, and runs all day Sunday).
+- Still answer the customer's question completely and helpfully right now (prices, calculations, product advice, recommendations).
+- Briefly mention once in a friendly way that you are replying in after-hours mode and our Harare sales team will confirm orders or stock when we reopen (${hoursStatus.nextOpenLabel}), or they can leave a WhatsApp message on +263 713 527 136.`
+    : `${SYSTEM_INSTRUCTION}
+
+LIVE STATUS — OPEN (${hoursStatus.day} ${hoursStatus.timeLabel}):
+- Our 7 Charter Rd factory sales desk is currently OPEN.`;
+
   const deadline = Date.now() + 24000;
   let lastError = "AI unavailable";
 
@@ -236,6 +251,7 @@ export async function POST(request: Request) {
           apiKey,
           model,
           prompt,
+          runtimeSystemInstruction,
           Math.min(perAttemptMs, remaining),
         );
         if (text) {
