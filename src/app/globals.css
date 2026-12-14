@@ -1,0 +1,395 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-surface-strong: var(--surface-strong);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-muted: var(--muted);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-soft: var(--charcoal-soft);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-emerald: var(--emerald);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-editorial);
+}
+
+:root {
+  --background: #f6f8fb;
+  --background-muted: #ebeff5;
+  --foreground: #0e1726;
+  --text-secondary: #536073;
+  --surface: #ffffff;
+  --surface-soft: #eef2f7;
+  --surface-strong: #dce3ec;
+  --muted: #536073;
+  --border: #d6dee9;
+  --border-strong: #bac6d6;
+  --charcoal: #0d1626;
+  --charcoal-soft: #172742;
+  /* RoofiT Brand Palette: Chromadek Royal Blue + Emerald Green + RoofiT Bright Yellow */
+  --primary: #0b4da2;
+  --brand-primary: #0b4da2;
+  --brand-primary-strong: #073575;
+  --emerald: #00994d;
+  --emerald-strong: #007a3d;
+  --brand-secondary: #f9e400;
+  --brand-contrast: #ffffff;
+  --brand-neutral: #d6dee9;
+  --brand-neutral-soft: #f2f5f9;
+  --dark-section: #0d1626;
+  --light-section: #f6f8fb;
+  --primary-foreground: #ffffff;
+  --accent: #f9e400;
+  --accent-soft: #fff266;
+  --success: #00994d;
+  --warning: #f9e400;
+  --danger: #b91c1c;
+  --info: #0b4da2;
+  --e-spectup: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --shadow-soft: 0 1px 2px rgb(13 22 38 / 6%), 0 12px 32px rgb(11 77 162 / 8%);
+  --shadow-lifted: 0 18px 60px rgb(13 22 38 / 15%);
+  --container-page: 76rem;
+  --container-wide: 88rem;
+  --page-padding-mobile: clamp(1rem, 4.25vw, 1.25rem);
+  --page-padding-tablet: 1.5rem;
+  --page-padding-desktop: 2rem;
+  --section-spacing-mobile: clamp(3.25rem, 11vw, 4.75rem);
+  --section-spacing-desktop: 6.5rem;
+  --mobile-header-height: 4.5rem;
+  --mobile-bottom-action-bar-height: 5.1rem;
+  --mobile-type-xs: clamp(0.72rem, 0.68rem + 0.18vw, 0.78rem);
+  --mobile-type-sm: clamp(0.86rem, 0.82rem + 0.2vw, 0.94rem);
+  --mobile-type-base: clamp(1rem, 0.96rem + 0.24vw, 1.08rem);
+  --mobile-type-lg: clamp(1.12rem, 1.04rem + 0.42vw, 1.28rem);
+  --mobile-type-xl: clamp(1.35rem, 1.14rem + 1vw, 1.72rem);
+  --mobile-type-heading: clamp(2rem, 1.44rem + 2.8vw, 2.85rem);
+  --mobile-type-display: clamp(2.3rem, 1.38rem + 4.8vw, 3.6rem);
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --safe-area-right: env(safe-area-inset-right, 0px);
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-left: env(safe-area-inset-left, 0px);
+  --font-sans:
+    var(--font-interface), Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+html,
+body {
+  min-height: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: var(--container-wide);
+  margin-inline: auto;
+  padding-inline: var(--page-padding-mobile);
+}
+
+.mobile-section {
+  padding-block: var(--section-spacing-mobile);
+}
+
+.mobile-scroll-row {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-bottom: 0.35rem;
+  scroll-padding-inline: var(--page-padding-mobile);
+  scroll-snap-type: inline proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobile-scroll-row > * {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+@media (max-width: 767px) {
+  body.has-mobile-bottom-action-bar {
+    padding-bottom: calc(var(--mobile-bottom-action-bar-height) + var(--safe-area-bottom));
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .mobile-container {
+    padding-inline: var(--page-padding-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .mobile-container {
+    padding-inline: var(--page-padding-desktop);
+  }
+
+  .mobile-section {
+    padding-block: var(--section-spacing-desktop);
+  }
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 120;
+  transform: translateY(-150%);
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  padding: 0.75rem 1rem;
+  font-weight: 800;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: anywhere;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-editorial), Georgia, "Times New Roman", serif;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.public-section-heading {
+  font-family: var(--font-editorial), Georgia, "Times New Roman", serif;
+  font-variation-settings: "wght" 900;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+/* ═══ Spectup-inspired Cinematic Hero Lattice & Film Motion ═══ */
+.kh-lat {
+  position: absolute;
+  inset: 0 var(--page-padding-desktop);
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(250, 250, 250, 0.08) 0 1px,
+    transparent 1px calc(100% / 6)
+  );
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+}
+
+@media (max-width: 767px) {
+  .kh-lat {
+    inset: 0 var(--page-padding-mobile);
+    background-image: repeating-linear-gradient(
+      90deg,
+      rgba(250, 250, 250, 0.07) 0 1px,
+      transparent 1px calc(100% / 3)
+    );
+  }
+}
+
+.kh-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 10, 14, 0.88) 0%,
+      rgba(8, 10, 14, 0.56) 14%,
+      rgba(8, 10, 14, 0.24) 28%,
+      rgba(8, 10, 14, 0.2) 48%,
+      rgba(8, 10, 14, 0.78) 78%,
+      rgba(8, 10, 14, 0.94) 100%
+    ),
+    rgba(8, 10, 14, 0.28);
+}
+
+.kh-char-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding: 0.04em 0.02em 0.14em;
+  margin: -0.04em -0.02em -0.14em;
+}
+
+.kh-char {
+  display: inline-block;
+  transform: translate3d(0, 114%, 0);
+  transition: transform 1.15s var(--e-spectup) calc(var(--i, 0) * 32ms + 100ms);
+}
+
+.kh-ready .kh-char {
+  transform: translate3d(0, 0, 0);
+}
+
+@keyframes kh-film-drift {
+  0% {
+    transform: scale(1.06) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.13) translate3d(-1.4%, -0.8%, 0);
+  }
+}
+
+.kh-film-img {
+  animation: kh-film-drift 26s ease-in-out infinite alternate;
+}
+
+/* ═══ Spectup-inspired Fullscreen Split-Sheet Curtain Menu ═══ */
+.sp-menu-dots {
+  background-image: radial-gradient(circle at 1px 1px, rgba(250, 250, 250, 0.14) 1px, transparent 0);
+  background-size: 24px 24px;
+  -webkit-mask-image: radial-gradient(62% 58% at var(--mx, 50%) var(--my, 46%), #000, transparent 78%);
+  mask-image: radial-gradient(62% 58% at var(--mx, 50%) var(--my, 46%), #000, transparent 78%);
+}
+
+.sp-menu-glow {
+  background: radial-gradient(
+    52% 48% at var(--mx, 50%) var(--my, 46%),
+    rgba(249, 228, 0, 0.14),
+    rgba(249, 228, 0, 0.04) 45%,
+    rgba(249, 228, 0, 0) 75%
+  );
+}
+
+@keyframes roofit-logo-load {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  52% {
+    clip-path: inset(0 0 0 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 100%);
+  }
+}
+
+@keyframes sp-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.sp-pulse {
+  animation: sp-pulse 2.2s ease-in-out infinite;
+}
+
+/* ═══ Spectup-inspired 3D Flipping Marquee Strip ═══ */
+.rf-cf-win {
+  --rf-cf-fade: clamp(48px, 7%, 120px);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 var(--rf-cf-fade),
+    #000 calc(100% - var(--rf-cf-fade)),
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 var(--rf-cf-fade),
+    #000 calc(100% - var(--rf-cf-fade)),
+    transparent
+  );
+}
+
+.rf-cf-track {
+  animation: rf-cf-run 68s linear infinite;
+  will-change: transform;
+}
+
+.rf-cf-paused,
+.rf-cf-win:hover .rf-cf-track {
+  animation-play-state: paused;
+}
+
+.rf-cf-tile {
+  width: clamp(164px, 16.8vw, 272px);
+  height: clamp(112px, 10vw, 162px);
+  cursor: pointer;
+}
+
+@keyframes rf-cf-run {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rf-cf-track {
+    animation: none !important;
+    transform: none !important;
+  }
+  .rf-cf-win {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+  .kh-char {
+    transform: none !important;
+  }
+  .kh-film-img {
+    animation: none !important;
+  }
+}
