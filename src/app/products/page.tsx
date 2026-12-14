@@ -26,7 +26,7 @@ export default async function ProductsPage({
       <section className="bg-charcoal pb-14 pt-32 text-white sm:pb-18 sm:pt-38">
         <div className="mobile-container">
           <p className="text-xs font-black uppercase tracking-[0.18em] text-accent sm:text-sm">
-            Direct Factory Supply • All Gauges 0.25mm – 0.50mm
+            Direct Factory Supply • All Gauges 0.21mm – 0.50mm
           </p>
           <h1 className="public-section-heading mt-3 text-[clamp(2.2rem,5vw,4rem)] leading-[0.95]">
             Roofing Sheets &amp; Accessories

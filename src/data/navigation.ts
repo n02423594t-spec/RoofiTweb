@@ -30,7 +30,7 @@ export const publicNavItems: PublicNavItem[] = [
     featured: {
       href: "/products",
       description:
-        "Factory-direct IBR, Q-Tile, S-Tile, Frosted Stone-Coated sheets, ridges, gutters, Alucushion, and nails — all gauges from 0.25mm to 0.50mm.",
+        "Factory-direct IBR, Q-Tile, S-Tile, Frosted Stone-Coated sheets, ridges, gutters, Allucushion, AC Fascia, and nails — gauges from 0.21mm to 0.50mm.",
     },
     items: [
       {

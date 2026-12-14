@@ -43,15 +43,14 @@ export const ROOFIT_FLIERS: Record<string, ChatFlierItem> = {
     name: "IBR Chromadek Roofing Sheets",
     subtitle: "860mm cover • Cut to your exact length • 10-Year Paint Warranty",
     badge: "FACTORY RATE",
-    startingPrice: "From $3.00/m",
+    startingPrice: "From $1.85/m",
     image: "/images/roofit/all-gauges-colors.jpg",
     rows: [
-      { spec: "0.25mm IBR × 860mm", detail: "Economy Chromadek", price: "$3.00 / m" },
-      { spec: "0.27mm IBR × 860mm", detail: "Standard Residential", price: "$3.49 / m" },
-      { spec: "0.30mm IBR × 860mm", detail: "Popular Home Spec", price: "$3.75 / m" },
+      { spec: "0.21mm IBR × 860mm", detail: "Economy Chromadek", price: "$1.85 / m" },
       { spec: "0.35mm IBR × 860mm", detail: "Strong Domestic", price: "$4.00 / m" },
-      { spec: "0.40mm IBR × 860mm", detail: "Heavy-Duty Residential", price: "$5.00 / m" },
+      { spec: "0.40mm IBR × 860mm", detail: "Heavy-Duty Residential", price: "$4.60 / m" },
       { spec: "0.50mm IBR × 860mm", detail: "Industrial / Commercial", price: "$6.00 / m" },
+      { spec: "0.40mm Frosted IBR", detail: "Smart & Shine Stone-Coated", price: "$5.50 / m" },
     ],
     waText: "Hello RoofiT Chromadek Factory, I would like to order IBR Chromadek sheets (860mm).",
   },
@@ -61,15 +60,14 @@ export const ROOFIT_FLIERS: Record<string, ChatFlierItem> = {
     name: "Q-Tile Executive Roofing Sheets",
     subtitle: "900mm cover • Sculpted tile finish • 10-Year Paint Warranty",
     badge: "EXECUTIVE FINISH",
-    startingPrice: "From $4.20/m",
+    startingPrice: "From $5.00/m",
     image: "/images/roofit/modern-home.jpg",
     rows: [
-      { spec: "0.25mm Q-Tile × 900mm", detail: "Budget Tile Look", price: "$4.20 / m" },
-      { spec: "0.27mm Q-Tile × 900mm", detail: "Standard Residential", price: "$4.20 / m" },
-      { spec: "0.30mm Q-Tile × 900mm", detail: "Popular Home Spec", price: "$4.80 / m" },
       { spec: "0.35mm Q-Tile × 900mm", detail: "Reinforced Residential", price: "$5.00 / m" },
       { spec: "0.40mm Q-Tile × 900mm", detail: "Executive Heavy Duty", price: "$5.80 / m" },
+      { spec: "0.45mm Q-Tile × 900mm", detail: "Superior Estate Spec", price: "$7.00 / m" },
       { spec: "0.50mm Q-Tile × 900mm", detail: "Premium Estate Spec", price: "$7.50 / m" },
+      { spec: "0.40mm Frosted Q-Tile", detail: "Smart & Shine Stone-Coated", price: "$6.50 / m" },
     ],
     waText: "Hello RoofiT Chromadek Factory, I would like to order Q-Tile roofing sheets (900mm).",
   },
@@ -79,14 +77,12 @@ export const ROOFIT_FLIERS: Record<string, ChatFlierItem> = {
     name: "S-Tile & Corrugated Sheets",
     subtitle: "920mm wide cover • Chromadek & Galvanized options",
     badge: "WIDE COVERAGE",
-    startingPrice: "From $3.00/m",
+    startingPrice: "From $1.85/m",
     image: "/images/roofit/built-to-protect.jpg",
     rows: [
-      { spec: "0.25mm S-Tile × 920mm", detail: "Economy Coverage", price: "$3.00 / m" },
-      { spec: "0.27mm S-Tile × 920mm", detail: "Standard Residential", price: "$3.49 / m" },
-      { spec: "0.30mm S-Tile × 920mm", detail: "All-Round Spec", price: "$3.75 / m" },
+      { spec: "0.21mm S-Tile × 920mm", detail: "Economy Coverage", price: "$1.85 / m" },
       { spec: "0.35mm S-Tile × 920mm", detail: "Strong Domestic", price: "$4.00 / m" },
-      { spec: "0.40mm S-Tile × 920mm", detail: "Heavy Duty", price: "$5.00 / m" },
+      { spec: "0.40mm S-Tile × 920mm", detail: "Heavy Duty", price: "$4.60 / m" },
       { spec: "0.50mm S-Tile × 920mm", detail: "Maximum Strength", price: "$6.00 / m" },
     ],
     waText: "Hello RoofiT Chromadek Factory, I would like a quote for S-Tile / Corrugated sheets.",
@@ -94,52 +90,49 @@ export const ROOFIT_FLIERS: Record<string, ChatFlierItem> = {
   frosted: {
     id: "frosted",
     flierTitle: "FROSTED STONE-COATED SHEETS — SMART & SHINE",
-    name: "Frosted Stone-Coated Range",
+    name: "Frosted Stone-Coated Range (0.40mm)",
     subtitle: "Textured matte shimmer • Blue, Charcoal Grey, Maroon & Green",
     badge: "NEW ON MARKET",
-    startingPrice: "Factory Quote",
+    startingPrice: "From $5.50/m",
     image: "/images/roofit/frosted-overview.jpg",
     rows: [
-      { spec: "Frosted Blue Q-Tile", detail: "900mm stone-coated matte", price: "Enquire" },
-      { spec: "Frosted Charcoal Grey IBR", detail: "860mm architectural matte", price: "Enquire" },
-      { spec: "Frosted Maroon IBR", detail: "860mm heritage stone-coated", price: "Enquire" },
-      { spec: "Frosted Forest Green", detail: "Q-Tile & IBR options", price: "Enquire" },
+      { spec: "Frosted IBR (0.40mm)", detail: "860mm cover • All Frosted colors", price: "$5.50 / m" },
+      { spec: "Frosted Q-Tile (0.40mm)", detail: "900mm cover • All Frosted colors", price: "$6.50 / m" },
+      { spec: "Colors Available", detail: "Frosted Blue, Charcoal, Maroon, Green", price: "In Stock" },
     ],
-    waText: "Hello RoofiT Chromadek Factory, please send live pricing for Frosted Stone-Coated sheets.",
+    waText: "Hello RoofiT Chromadek Factory, I would like to order Frosted Stone-Coated sheets (0.40mm).",
   },
   gutters: {
     id: "gutters",
-    flierTitle: "ROLLTOP RIDGES, Q-TILE RIDGES & VALLEY GUTTERS",
-    name: "Color-Matched Ridges & Gutters",
-    subtitle: "Matched to your exact sheet gauge & color • Side Flashings & Door Caps",
+    flierTitle: "RIDGES, FLASHINGS & VALLEY GUTTERS",
+    name: "Color-Matched Ridges, Flashings & Gutters",
+    subtitle: "Matched to your exact sheet gauge & color • Bent to order",
     badge: "COLOR-MATCHED",
-    startingPrice: "From $5.00",
+    startingPrice: "From $6.00",
     image: "/images/roofit/bright-colours.jpg",
     rows: [
-      { spec: "0.25mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$5.00" },
-      { spec: "0.27mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$6.00" },
-      { spec: "0.30mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$7.00" },
-      { spec: "0.35mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$7.00" },
-      { spec: "0.40mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$8.00" },
-      { spec: "0.50mm Ridge / Valley Gutter", detail: "Rolltop, Q-Tile or Valley", price: "$9.00" },
+      { spec: "Ridge Rolltop (0.35mm / 0.40mm)", detail: "IBR & S-Tile apex", price: "$7 / $8" },
+      { spec: "Q-Tile Ridge (0.35mm / 0.40mm)", detail: "Executive Q-Tile apex", price: "$8 / $9" },
+      { spec: "Flashing (0.35 / 0.40 / 0.50mm)", detail: "Side & apron flashings", price: "$6 / $7 / $8" },
+      { spec: "Valley Gutters (0.35 / 0.40 / 0.50mm)", detail: "Heavy storm drainage", price: "$7 / $8 / $9" },
     ],
-    waText: "Hello RoofiT Chromadek Factory, I would like to order color-matched ridges and valley gutters.",
+    waText: "Hello RoofiT Chromadek Factory, I would like to order ridges, flashings, and valley gutters.",
   },
   pricelist: {
     id: "pricelist",
-    flierTitle: "ROOFIT OFFICIAL FACTORY REFERENCE PRICELIST",
-    name: "Complete Factory Pricelist",
-    subtitle: "IBR, Q-Tile, S-Tile, Ridges & Valley Gutters (0.25mm – 0.50mm)",
-    badge: "ALL GAUGES",
-    startingPrice: "From $3.00/m",
+    flierTitle: "ROOFIT OFFICIAL FACTORY PRICELIST (USD)",
+    name: "Complete 2026 Factory Pricelist",
+    subtitle: "IBR, Q-Tile, S-Tile, Frosted, Ridges, Gutters, Nails & Accessories",
+    badge: "UPDATED PRICES",
+    startingPrice: "From $1.85/m",
     image: "/images/roofit/pricelist.jpg",
     rows: [
-      { spec: "IBR (860mm)", detail: "0.25mm – 0.50mm", price: "$3.00 – $6.00 / m" },
-      { spec: "Q-Tile (900mm)", detail: "0.25mm – 0.50mm", price: "$4.20 – $7.50 / m" },
-      { spec: "S-Tile (920mm)", detail: "0.25mm – 0.50mm", price: "$3.00 – $6.00 / m" },
-      { spec: "Rolltop / Q-Tile Ridges", detail: "0.25mm – 0.50mm", price: "$5.00 – $9.00" },
-      { spec: "Valley Gutters", detail: "0.25mm – 0.50mm", price: "$5.00 – $9.00" },
-      { spec: "Alucushion, Nails & Coils", detail: "Safetop, U, Clout, Wire", price: "Factory Rates" },
+      { spec: "IBR / S-Tile (0.21–0.50mm)", detail: "Frosted IBR 0.40mm $5.50/m", price: "$1.85 – $6.00 / m" },
+      { spec: "Q-Tile (0.35–0.50mm)", detail: "Frosted Q-Tile 0.40mm $6.50/m", price: "$5.00 – $7.50 / m" },
+      { spec: "Ridge Rolltop / Q-Tile Ridge", detail: "0.35mm & 0.40mm", price: "$7 – $9" },
+      { spec: "Flashing / Valley Gutters", detail: "0.35mm, 0.40mm, 0.50mm", price: "$6 – $9" },
+      { spec: "Allucushion / AC Fascia", detail: "PVC Wire $6/kg", price: "$65 / $11" },
+      { spec: "Wire / Safetop / Clout Nails", detail: "3\"/4\"/5\" Wire, Safetop, Clout", price: "$2.50 / $3.50 / $4.50" },
     ],
     waText: "Hello RoofiT Chromadek Factory, please confirm your latest factory pricelist.",
   },
@@ -155,21 +148,18 @@ export const ROOFIT_MAP_CARD: ChatMapCard = {
     "https://www.google.com/maps?q=7+Charter+Road,+Harare,+Zimbabwe&output=embed",
 };
 
-const GAUGE_RATES = {
-  ibr: { "0.25": 3.0, "0.27": 3.49, "0.30": 3.75, "0.35": 4.0, "0.40": 5.0, "0.50": 6.0 },
-  qtile: { "0.25": 4.2, "0.27": 4.2, "0.30": 4.8, "0.35": 5.0, "0.40": 5.8, "0.50": 7.5 },
-  stile: { "0.25": 3.0, "0.27": 3.49, "0.30": 3.75, "0.35": 4.0, "0.40": 5.0, "0.50": 6.0 },
-} as const;
+const GAUGE_RATES: Record<"ibr" | "qtile" | "stile", Record<string, number>> = {
+  ibr: { "0.21": 1.85, "0.35": 4.0, "0.40": 4.6, "0.50": 6.0 },
+  qtile: { "0.35": 5.0, "0.40": 5.8, "0.45": 7.0, "0.50": 7.5 },
+  stile: { "0.21": 1.85, "0.35": 4.0, "0.40": 4.6, "0.50": 6.0 },
+};
 
-type GaugeKey = keyof typeof GAUGE_RATES.ibr;
-
-function normalizeGauge(raw: string): GaugeKey | null {
+function normalizeGauge(raw: string): string | null {
   const num = parseFloat(raw);
-  if (Math.abs(num - 0.25) < 0.01) return "0.25";
-  if (Math.abs(num - 0.27) < 0.01) return "0.27";
-  if (Math.abs(num - 0.3) < 0.01) return "0.30";
+  if (Math.abs(num - 0.21) < 0.01) return "0.21";
   if (Math.abs(num - 0.35) < 0.01) return "0.35";
   if (Math.abs(num - 0.4) < 0.01) return "0.40";
+  if (Math.abs(num - 0.45) < 0.01) return "0.45";
   if (Math.abs(num - 0.5) < 0.01) return "0.50";
   return null;
 }
@@ -247,8 +237,8 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
     };
   }
 
-  // 1. Smart Instant Measurement Calculation (e.g. "30 sheets 4.5m 0.40mm Q-Tile" or "100m 0.30mm IBR")
-  const gaugeMatch = lower.match(/\b(0\.(?:25|27|30|3|35|40|4|50|5))\s*(?:mm)?\b/);
+  // 1. Smart Instant Measurement Calculation (e.g. "30 sheets 4.5m 0.40mm Q-Tile" or "100m 0.35mm IBR")
+  const gaugeMatch = lower.match(/\b(0\.(?:21|35|40|4|45|50|5))\s*(?:mm)?\b/);
   const gaugeKey = gaugeMatch ? normalizeGauge(gaugeMatch[1]) : null;
   const sheetsLenMatch =
     lower.match(/\b(\d{1,4})\s*(?:sheets?|pcs?|pieces?)\s*(?:x|×|of|at|by)?\s*(\d+(?:\.\d+)?)\s*(?:m|meter|meters|metre|metres)\b/i) ||
@@ -265,7 +255,8 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
 
   if (sheetsLenMatch || (totalMetersMatch && (detectedProfile || gaugeKey))) {
     const profileKey = detectedProfile || (context.lastProfile as "ibr" | "qtile" | "stile") || "ibr";
-    const chosenGauge: GaugeKey = gaugeKey || (context.lastGauge as GaugeKey) || "0.30";
+    const preferredGauge = gaugeKey || context.lastGauge || "0.35";
+    const chosenGauge = GAUGE_RATES[profileKey][preferredGauge] ? preferredGauge : "0.35";
     const rate = GAUGE_RATES[profileKey][chosenGauge];
     const profileLabel =
       profileKey === "qtile"
@@ -351,19 +342,18 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
   if (/\b(?:frosted|stone(?:[\s-]?coated)?|smart\s*&?\s*shine|matte|textured)\b/i.test(lower)) {
     return {
       text: [
-        `✨ **RoofiT Frosted Stone-Coated Sheets (Smart & Shine)**`,
+        `✨ **RoofiT Frosted Stone-Coated Sheets (0.40mm)**`,
         `Our signature textured stone-coated range delivers luxury matte sparkle, reduces glare, dampens heavy rain noise, and resists scratches.`,
         ``,
-        `**Available Profiles & Colors:**`,
-        `• **Frosted Blue** *(Q-Tile & IBR)*`,
-        `• **Frosted Charcoal Grey** *(IBR & Q-Tile)*`,
-        `• **Frosted Maroon** *(IBR & Q-Tile)*`,
-        `• **Frosted Forest Green** *(Q-Tile & IBR)*`,
+        `**Factory Prices (0.40mm):**`,
+        `• **Frosted IBR (0.40mm):** **$5.50/m**`,
+        `• **Frosted Q-Tile (0.40mm):** **$6.50/m**`,
+        `• **Colors:** Frosted Blue, Frosted Charcoal Grey, Frosted Maroon & Frosted Green`,
         ``,
-        `*Custom cut-to-length at 7 Charter Rd. Tap below to inspect the Frosted Flier or request live pricing on WhatsApp!*`,
+        `*Custom cut-to-length at 7 Charter Rd. Tap below to inspect the Frosted Flier or order on WhatsApp!*`,
       ].join("\n"),
       fliers: [ROOFIT_FLIERS.frosted],
-      waText: `Hello RoofiT Chromadek Factory, I would like current prices for Frosted Stone-Coated sheets.`,
+      waText: `Hello RoofiT Chromadek Factory, I would like to order Frosted Stone-Coated sheets (0.40mm).`,
       nextContext: { ...context, lastTopic: "frosted" },
     };
   }
@@ -375,10 +365,10 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
         `🏠 **Q-Tile Chromadek Roofing Sheets (900mm Cover)**`,
         `Classic sculpted tile appearance with lightweight, storm-proof steel and a **10-Year Paint Warranty**.`,
         ``,
-        `**Factory Reference Rates (per meter):**`,
-        `• **0.25mm:** **$4.20/m** | **0.27mm:** **$4.20/m**`,
-        `• **0.30mm:** **$4.80/m** | **0.35mm:** **$5.00/m**`,
-        `• **0.40mm:** **$5.80/m** | **0.50mm:** **$7.50/m**`,
+        `**Factory Rates (per meter):**`,
+        `• **0.35mm:** **$5.00/m** | **0.40mm:** **$5.80/m**`,
+        `• **0.45mm:** **$7.00/m** | **0.50mm:** **$7.50/m**`,
+        `• **Frosted Q-Tile (0.40mm):** **$6.50/m**`,
         ``,
         `Type your sheet count & length *(e.g. "28 sheets 4.5m 0.40mm Q-Tile")* for an instant total!`,
       ].join("\n"),
@@ -395,10 +385,10 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
         `🏭 **IBR Chromadek Roofing Sheets (860mm Cover)**`,
         `High-strength Inverted Box Rib sheets for residential homes, warehouses, and industrial roofs — backed by a **10-Year Paint Warranty**.`,
         ``,
-        `**Factory Reference Rates (per meter):**`,
-        `• **0.25mm:** **$3.00/m** | **0.27mm:** **$3.49/m**`,
-        `• **0.30mm:** **$3.75/m** | **0.35mm:** **$4.00/m**`,
-        `• **0.40mm:** **$5.00/m** | **0.50mm:** **$6.00/m**`,
+        `**Factory Rates (per meter):**`,
+        `• **0.21mm:** **$1.85/m** | **0.35mm:** **$4.00/m**`,
+        `• **0.40mm:** **$4.60/m** | **0.50mm:** **$6.00/m**`,
+        `• **Frosted IBR (0.40mm):** **$5.50/m**`,
         ``,
         `Type your sheet count & length *(e.g. "30 sheets 4m 0.35mm IBR")* for an instant total!`,
       ].join("\n"),
@@ -415,10 +405,9 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
         `🛡️ **S-Tile, Corrugated & Galvanized Sheets (920mm Cover)**`,
         `Wide 920mm coverage for cost-effective strength in both pre-painted Chromadek and Galvanized finishes.`,
         ``,
-        `**Factory Reference Rates (per meter):**`,
-        `• **0.25mm:** **$3.00/m** | **0.27mm:** **$3.49/m**`,
-        `• **0.30mm:** **$3.75/m** | **0.35mm:** **$4.00/m**`,
-        `• **0.40mm:** **$5.00/m** | **0.50mm:** **$6.00/m**`,
+        `**Factory Rates (per meter):**`,
+        `• **0.21mm:** **$1.85/m** | **0.35mm:** **$4.00/m**`,
+        `• **0.40mm:** **$4.60/m** | **0.50mm:** **$6.00/m**`,
       ].join("\n"),
       fliers: [ROOFIT_FLIERS.stile],
       waText: `Hello RoofiT Chromadek Factory, I would like a quote for S-Tile / Corrugated / Galvanized sheets.`,
@@ -430,13 +419,12 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
   if (/\b(?:ridge|ridges|rolltop|gutter|gutters|valley|flashing|door\s*caps?)\b/i.test(lower)) {
     return {
       text: [
-        `🌧️ **Rolltop Ridges, Q-Tile Ridges, Valley Gutters & Flashings**`,
+        `🌧️ **Ridges, Flashings & Valley Gutters**`,
         `Precision-folded and color-matched to your exact roofing sheets:`,
-        `• **0.25mm:** **$5** | **0.27mm:** **$6**`,
-        `• **0.30mm:** **$7** | **0.35mm:** **$7**`,
-        `• **0.40mm:** **$8** | **0.50mm:** **$9**`,
-        ``,
-        `We also supply **Side Flashing Gutters** and **Door Caps** bent to order at 7 Charter Rd.`,
+        `• **Ridge Rolltop:** **0.35mm $7** | **0.40mm $8**`,
+        `• **Q-Tile Ridge:** **0.35mm $8** | **0.40mm $9**`,
+        `• **Flashing:** **0.35mm $6** | **0.40mm $7** | **0.50mm $8**`,
+        `• **Valley Gutters:** **0.35mm $7** | **0.40mm $8** | **0.50mm $9**`,
       ].join("\n"),
       fliers: [ROOFIT_FLIERS.gutters],
       waText: `Hello RoofiT Chromadek Factory, I need pricing for ridges, valley gutters, and flashings.`,
@@ -444,20 +432,20 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
     };
   }
 
-  // 9. Alucushion, Nails & Coils
-  if (/\b(?:alucushion|allucusion|insulation|nails?|safetop|clout|wire\s*nail|u[\s-]?nail|coils?|accessories|hardware)\b/i.test(lower)) {
+  // 9. Alucushion, Nails, Fascia & PVC Wire
+  if (/\b(?:alucushion|allucusion|allucushion|insulation|nails?|safetop|clout|wire\s*nail|pvc|fascia|u[\s-]?nail|coils?|accessories|hardware)\b/i.test(lower)) {
     return {
       text: [
-        `🧰 **Alucushion, Roofing Nails, Door Caps & Coils**`,
+        `🧰 **Allucushion, Nails, AC Fascia & PVC Coated Wire**`,
         `Complete your entire roof in one stop at **7 Charter Rd, Harare**:`,
-        `• **Alucushion:** Reflective thermal roof insulation to keep interiors cool`,
-        `• **Roofing Nails:** Safetop Nails, U Nails, Clout Nails, and Wire Nails`,
-        `• **Door Caps & Side Flashings:** Precision folded in matching colors`,
-        `• **Steel Coils:** Bulk Chromadek & Galvanized coils for contractors & hardware stores`,
-        ``,
-        `Message our sales desk on WhatsApp for today's bundle rates!`,
+        `• **Allucushion Insulation:** **$65.00**`,
+        `• **AC Fascia Boards:** **$11.00**`,
+        `• **PVC Coated Wire:** **$6.00 / kg**`,
+        `• **Wire Nails (3", 4", 5"):** **$2.50 / kg**`,
+        `• **Safetop Nails:** **$3.50**`,
+        `• **Clout Nails:** **$4.50 / kg**`,
       ].join("\n"),
-      waText: `Hello RoofiT Chromadek Factory, please quote me on Alucushion, roofing nails, and accessories.`,
+      waText: `Hello RoofiT Chromadek Factory, please quote me on Allucushion, AC Fascia, PVC Wire, and roofing nails.`,
       nextContext: { ...context, lastTopic: "accessories" },
     };
   }
@@ -470,9 +458,9 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
         `All our Chromadek sheets carry a **10-Year Paint Warranty** against peeling and premature fading.`,
         ``,
         `• **Chromadek Gloss Colors:** Royal Blue, Charcoal Grey, Forest Green, Crimson Red, Deep Maroon`,
-        `• **Frosted Stone-Coated Colors:** Frosted Blue, Frosted Charcoal Grey, Frosted Maroon, Frosted Green`,
+        `• **Frosted Stone-Coated (0.40mm):** Frosted Blue, Frosted Charcoal Grey, Frosted Maroon, Frosted Green ($5.50/m IBR · $6.50/m Q-Tile)`,
         `• **Galvanized Finish:** Classic zinc-coated steel`,
-        `• **All Gauges in Stock:** 0.25mm, 0.27mm, 0.30mm, 0.35mm, 0.40mm, and 0.50mm`,
+        `• **Gauges in Stock:** 0.21mm, 0.35mm, 0.40mm, 0.45mm (Q-Tile), and 0.50mm`,
       ].join("\n"),
       fliers: [ROOFIT_FLIERS.ibr],
       nextContext: { ...context, lastTopic: "colors" },
@@ -483,14 +471,14 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
   if (/\b(?:price|prices|pricelist|cost|how\s+much|quote|quotation|rates?|marata|sheets?)\b/i.test(lower)) {
     return {
       text: [
-        `💰 **RoofiT Factory Reference Pricelist (USD)**`,
-        `• **IBR Chromadek (860mm):** **$3.00/m** (0.25mm) up to **$6.00/m** (0.50mm)`,
-        `• **Q-Tile Sheets (900mm):** **$4.20/m** (0.25mm) up to **$7.50/m** (0.50mm)`,
-        `• **S-Tile / Corrugated (920mm):** **$3.00/m** (0.25mm) up to **$6.00/m** (0.50mm)`,
-        `• **Rolltop Ridges, Q-Tile Ridges & Valley Gutters:** **$5 – $9** (0.25mm – 0.50mm)`,
-        `• **Frosted Stone-Coated, Alucushion, Nails & Coils:** Factory-direct quotes`,
+        `💰 **RoofiT Factory Pricelist (USD)**`,
+        `• **IBR / S-Tile:** **0.21mm $1.85/m** | **0.35mm $4.00/m** | **0.40mm $4.60/m** | **0.50mm $6.00/m** | **Frosted IBR 0.40mm $5.50/m**`,
+        `• **Q-Tile:** **0.35mm $5.00/m** | **0.40mm $5.80/m** | **0.45mm $7.00/m** | **0.50mm $7.50/m** | **Frosted 0.40mm $6.50/m**`,
+        `• **Ridge Rolltop:** **$7** (0.35mm) | **$8** (0.40mm) • **Q-Tile Ridge:** **$8** (0.35mm) | **$9** (0.40mm)`,
+        `• **Flashing:** **$6 / $7 / $8** (0.35–0.50mm) • **Valley Gutters:** **$7 / $8 / $9** (0.35–0.50mm)`,
+        `• **Accessories:** **Allucushion $65** | **AC Fascia $11** | **PVC Wire $6/kg** | **Wire Nails $2.50/kg** | **Safetop $3.50** | **Clout $4.50/kg**`,
         ``,
-        `Tip: Type your roof measurements *(e.g. "24 sheets 4.2m 0.30mm IBR")* and I'll calculate your exact total right here!`,
+        `Tip: Type your roof measurements *(e.g. "24 sheets 4.2m 0.40mm IBR")* and I'll calculate your exact total right here!`,
       ].join("\n"),
       fliers: [ROOFIT_FLIERS.pricelist],
       waText: `Hello RoofiT Chromadek Factory, please send me your latest pricelist and confirm stock.`,
@@ -509,10 +497,10 @@ export function processRoofitQuery(rawInput: string, context: ChatContext = {}):
         `💡 **RoofiT Expert Recommendation — Choosing the Right Roof**`,
         `Here is what we suggest based on your project & budget:`,
         ``,
-        `• **Best for Executive / Modern Homes:** **Q-Tile (0.35mm–0.40mm, $5.00–$5.80/m)** or **Frosted Stone-Coated ("Smart & Shine")** — luxury tile finish, lower glare, and quieter in heavy rain.`,
-        `• **Best All-Round Family Home Value:** **0.30mm–0.35mm IBR ($3.75–$4.00/m)** — strong, storm-proof, and backed by our **10-Year Paint Warranty**.`,
-        `• **Best Budget / Wide Coverage:** **0.27mm–0.30mm S-Tile ($3.49–$3.75/m)** — widest **920mm cover** means fewer sheets needed.`,
-        `• **Best for Warehouses & Industrial:** **0.40mm–0.50mm IBR ($5.00–$6.00/m)** for heavy-duty spans.`,
+        `• **Best for Executive / Modern Homes:** **Q-Tile (0.40mm–0.50mm, $5.80–$7.50/m)** or **Frosted Stone-Coated 0.40mm (IBR $5.50/m, Q-Tile $6.50/m)** — luxury finish, lower glare, and quieter in heavy rain.`,
+        `• **Best All-Round Family Home Value:** **0.35mm–0.40mm IBR ($4.00–$4.60/m)** or **0.35mm Q-Tile ($5.00/m)** — strong, storm-proof, with our **10-Year Paint Warranty**.`,
+        `• **Best Budget / Wide Coverage:** **0.21mm IBR or S-Tile ($1.85/m)** — S-Tile's **920mm cover** means fewer sheets needed.`,
+        `• **Best for Warehouses & Industrial:** **0.40mm–0.50mm IBR ($4.60–$6.00/m)** for heavy-duty spans.`,
         ``,
         `Tell me your **building type** (e.g. 3-bed house, cottage, warehouse) or **roof dimensions**, and I will recommend the exact gauge, profile, and estimated USD cost!`,
       ].join("\n"),

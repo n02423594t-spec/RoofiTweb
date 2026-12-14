@@ -264,7 +264,7 @@ export function Hero() {
                 <span className="text-[0.7rem] leading-4 text-white/78 sm:text-[0.72rem]">
                   Paint Warranty · All Gauges
                   <br />
-                  <strong className="text-white">IBR from $3.00/m</strong>
+                  <strong className="text-white">IBR from $1.85/m</strong>
                 </span>
               </Link>
 

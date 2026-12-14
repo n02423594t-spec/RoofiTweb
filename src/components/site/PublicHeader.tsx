@@ -354,7 +354,7 @@ export function PublicHeader() {
                             href="/products?category=sheets"
                             onClick={() => setMenuOpen(false)}
                           >
-                            0.25mm – 0.35mm Chromadek
+                            0.21mm – 0.35mm Chromadek
                           </Link>
                           <Link
                             className="transition hover:text-white"

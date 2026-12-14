@@ -7,12 +7,14 @@ import { defaultViewport, motionEase } from "@animations";
 import { roofitColors, roofitCompany, roofitProducts } from "@data/roofit";
 import { cn } from "@utils/cn";
 
-const pricedProfiles = roofitProducts.filter((p) => p.gauges && p.gauges.length > 0);
+const pricedProfiles = roofitProducts.filter(
+  (p) => (p.category === "sheets" || p.category === "gutters") && p.gauges && p.gauges.length > 0,
+);
 
 export function RoofEstimatorSection({ compact = false }: { compact?: boolean }) {
   const reduced = useReducedMotion();
   const [selectedProfileId, setSelectedProfileId] = useState(pricedProfiles[0].id);
-  const [selectedGaugeIndex, setSelectedGaugeIndex] = useState(2); // 0.30mm default
+  const [selectedGaugeIndex, setSelectedGaugeIndex] = useState(1); // 0.35mm default
   const [selectedColor, setSelectedColor] = useState(roofitColors[0].name);
   const [sheetCount, setSheetCount] = useState(24);
   const [sheetLength, setSheetLength] = useState(4.2);
@@ -63,7 +65,7 @@ export function RoofEstimatorSection({ compact = false }: { compact?: boolean })
             Instant Roof Sheet Estimator
           </h2>
           <p className="mt-3 text-sm leading-6 text-muted sm:text-base">
-            Select your roofing profile, steel gauge (0.25mm–0.50mm), color, and sheet measurements using RoofiT&apos;s factory reference rates, then send your exact bill of quantities straight to our Charter Road sales desk on WhatsApp.
+            Select your roofing profile, steel gauge (0.21mm–0.50mm), color, and sheet measurements using RoofiT&apos;s factory reference rates, then send your exact bill of quantities straight to our Charter Road sales desk on WhatsApp.
           </p>
         </div>
 

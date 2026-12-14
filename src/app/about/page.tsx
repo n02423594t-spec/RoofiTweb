@@ -26,7 +26,7 @@ const strengths = [
   {
     icon: Award,
     title: "All Gauges & Vibrant Colours",
-    text: "Full thickness range from 0.25mm to 0.50mm in Royal Blue, Charcoal Grey, Forest Green, Crimson Red, and Maroon.",
+    text: "Full thickness range from 0.21mm to 0.50mm in Royal Blue, Charcoal Grey, Forest Green, Crimson Red, and Maroon.",
   },
   {
     icon: Truck,
